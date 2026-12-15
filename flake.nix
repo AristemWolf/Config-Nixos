@@ -3,13 +3,8 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     hyprland.url = "github:hyprwm/Hyprland";
-    hyprland-plugins = {
-      url = "github:hyprwm/hyprland-plugins";
-      inputs.hyprland.follows = "hyprland";
-    };
 
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
@@ -25,26 +20,19 @@
       url = "github:whitecatboard/whitecat-console";
       flake = false;
     };
-
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, noctalia, home-manager, hyprland, ... }@inputs:
-  {
+  outputs = { nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations = {
-      # PC Fixe (Desktop)
-      desktop = nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
+      # Le nom correspond à networking.hostName : `nixos-rebuild switch --flake .`
+      # (sans "#...") fonctionne donc directement.
+      Aristem = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         modules = [
-          ./configuration.nix
+          ./hosts/aristem
           home-manager.nixosModules.home-manager
         ];
       };
-      # Alias de compatibilitÃ©
-      nixos = self.nixosConfigurations.desktop;
-      Aristem = self.nixosConfigurations.desktop;
-
-
     };
   };
 }

@@ -1,16 +1,17 @@
 { pkgs, inputs, ... }:
 
 {
-  home.username = "aristem";
-  home.homeDirectory = "/home/aristem";
-  home.stateVersion = "26.05";
-
   imports = [
     inputs.noctalia.homeModules.default
+    ./hyprland.nix
   ];
 
+  home.username = "aristem";
+  home.homeDirectory = "/home/aristem";
+  home.stateVersion = "26.05"; # ne pas changer
+
   home.packages = [
-    inputs.noctalia.packages.${pkgs.system}.default
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   programs.noctalia = {
@@ -32,18 +33,5 @@
         Enabled = true;
       };
     };
-  };
-
-  wayland.windowManager.hyprland = {
-    enable = true;
-
-    configType = "lua";
-
-    systemd = {
-      enable = true;
-      variables = [ "--all" ];
-    };
-
-    extraConfig = builtins.readFile ./hyprland.lua;
   };
 }

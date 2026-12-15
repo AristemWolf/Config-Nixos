@@ -54,8 +54,4 @@ in
   environment.systemPackages = [
     wcc
   ];
-
-  users.users.aristem.extraGroups = [
-    "dialout"
-  ];
 }

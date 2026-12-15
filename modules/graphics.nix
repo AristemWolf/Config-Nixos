@@ -1,3 +1,5 @@
+# Portable Intel + NVIDIA (PRIME offload : l'iGPU affiche, le GPU NVIDIA est
+# utilisé à la demande, par ex. avec `nvidia-offload <commande>`).
 { ... }:
 
 {

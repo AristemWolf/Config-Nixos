@@ -11,6 +11,7 @@
       "docker"
       "vboxusers"
       "wireshark"
+      "dialout" # accès aux ports série (whitecat / picocom)
     ];
   };
 }

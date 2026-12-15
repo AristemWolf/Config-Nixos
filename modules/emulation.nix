@@ -1,15 +1,13 @@
-
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
-  
   # Compatibilité AppImage pour Arkeyan Launcher
   programs.appimage = {
     enable = true;
     binfmt = true;
   };
 
-  # Émulateurs et outils
+  # Émulateurs
   environment.systemPackages = with pkgs; [
     pcsx2
     rpcs3
@@ -17,6 +15,5 @@
 
     vulkan-tools
     pciutils
-    usbutils
   ];
 }
