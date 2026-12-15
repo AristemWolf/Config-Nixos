@@ -12,8 +12,8 @@
 | Changer mes raccourcis Hyprland        | `home/aristem/hypr/modules/binds.lua`|
 | Changer l'apparence de Hyprland        | `home/aristem/hypr/modules/appearance.lua` |
 | Configurer mes écrans                  | `home/aristem/hypr/modules/monitors.lua`   |
-| Régler Noctalia, KeePassXC (utilisateur) | `home/aristem/default.nix`         |
-| Ajouter un nouveau sujet               | nouveau fichier dans `modules/` + ligne dans `modules/default.nix` |
+| Régler Noctalia, KeePassXC (utilisateur) | `home/aristem/défault.nix`         |
+| Ajouter un nouveau sujet               | nouveau fichier dans `modules/` + ligne dans `modules/défault.nix` |
 
 ## Arborescence
 ```
