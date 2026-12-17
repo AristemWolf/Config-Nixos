@@ -4,6 +4,8 @@
   imports = [
     inputs.noctalia.homeModules.default
     ./hyprland.nix
+    ./nixcord.nix
+
   ];
 
   home.username = "aristem";
@@ -19,6 +21,11 @@
     systemd.enable = true;
   };
 
+  # Les réglages (plugins, thème, etc.) vont ici ; voir le README de nixcord.
+  programs.nixcord = {
+    enable = true;
+  };
+
   programs.quickshell = {
     enable = true;
     # Désactivé pendant le développement :
@@ -28,10 +35,10 @@
   programs.keepassxc = {
     enable = true;
 
-    settings = {
-      Browser = {
-        Enabled = true;
-      };
-    };
+    # settings = {
+    #   Browser = {
+    #     Enabled = true;
+    #   };
+    # };
   };
 }

@@ -41,7 +41,6 @@
     playerctl
 
     # Communication et jeux (Steam : voir programs.steam dans desktop.nix)
-    discord
     prismlauncher
 
     # Matériel

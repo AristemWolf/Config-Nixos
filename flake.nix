@@ -20,6 +20,10 @@
       url = "github:whitecatboard/whitecat-console";
       flake = false;
     };
+
+    nixcord = {
+      url = "github:4evy/nixcord";
+    };
   };
 
   outputs = { nixpkgs, home-manager, ... }@inputs: {
