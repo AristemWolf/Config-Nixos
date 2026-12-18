@@ -12,8 +12,5 @@
     pcsx2
     rpcs3
     ppsspp
-
-    vulkan-tools
-    pciutils
   ];
 }

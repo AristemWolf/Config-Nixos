@@ -21,11 +21,6 @@
     systemd.enable = true;
   };
 
-  # Les réglages (plugins, thème, etc.) vont ici ; voir le README de nixcord.
-  programs.nixcord = {
-    enable = true;
-  };
-
   programs.quickshell = {
     enable = true;
     # Désactivé pendant le développement :

@@ -20,4 +20,9 @@
     offload.enable = true;
     offload.enableOffloadCmd = true;
   };
+
+  environment.systemPackages = with pkgs; [
+    vulkan-tools
+    pciutils
+  ];
 }

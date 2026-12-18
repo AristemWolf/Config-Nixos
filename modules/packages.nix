@@ -39,6 +39,9 @@
     vlc
     ffmpeg
     playerctl
+    obs-studio
+    obs-cmd
+    brightnessctl
 
     # Communication et jeux (Steam : voir programs.steam dans desktop.nix)
     prismlauncher
